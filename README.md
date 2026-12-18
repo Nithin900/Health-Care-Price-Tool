@@ -123,6 +123,23 @@ Key exploratory data analysis conducted:
 
 ---
 
+### **Repository Layout**
+| Folder | What's in it |
+|---|---|
+| `notebooks/` | Cleaning, text preprocessing, TX analysis and the ML model notebooks |
+| `data/` | `BENEFIT_GROUPED.csv` and the NASHP data dictionary |
+| `reports/` | Exported model report (HTML) and the payment methodology document |
+| `app/` | Streamlit demo (`streamlit run app/streamlit-demo-new.py`) |
+| `Dashboard/` | Tableau workbooks, dashboard images and the Payment & Value of Care EDA |
+| `benefits/` | Benefits and Cost Sharing dataset notebooks and data dictionary |
+| `payments-value-care-all/` | Payment and Value of Care hospital dataset and notebook |
+| `NASHP/` | NASHP Hospital Cost Tool variable definitions |
+| `capstone-files/` | Capstone project documents and meeting minutes |
+
+Each folder also has a `category/<folder>` branch for work on that part before merging into `main`.
+
+---
+
 ### **How to Use**  
 1. Clone the repository:  
    ```bash
